@@ -6,12 +6,12 @@ https://satojwork.com （GitHub Pages）
 
 | パス | 内容 |
 | --- | --- |
-| `index.html` | トップ（スライドショー・紹介・プロフィール・お問い合わせ） |
+| `index.html` | トップ（縦組みの見出し・競技ごとの見開き・略歴・お問い合わせ） |
 | `portfolio.html` | 作品一覧（競技別の絞り込み・拡大表示） |
 | `css/style.css` | 共通スタイル |
 | `js/i18n.js` | 日本語 / 英語の文言と切り替え |
 | `js/photos.js` | 作品の一覧データ |
-| `js/home.js` / `js/gallery.js` | スライドショー / ギャラリー・拡大表示 |
+| `js/home.js` / `js/gallery.js` | トップの作品数・ほかの競技 / ギャラリー・拡大表示 |
 | `photos/thumb/` `photos/large/` | Web 表示用に縮小した画像（WebP） |
 | `image/` | 元画像（サイトからは直接読み込まない） |
 
@@ -30,4 +30,4 @@ https://satojwork.com （GitHub Pages）
 
 新しい競技カテゴリを作る場合は、`js/i18n.js` の `ja` / `en` 両方に `cat_カテゴリ名` を追加してください。
 
-CSS / JS を変更したら、`index.html` と `portfolio.html` で読み込んでいる `?v=2` の数字を上げてください（ブラウザに古いファイルが残るのを防ぎます）。
+CSS / JS を変更したら、`index.html` と `portfolio.html` で読み込んでいる `?v=` の数字を上げてください（ブラウザに古いファイルが残るのを防ぎます）。

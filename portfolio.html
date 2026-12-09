@@ -6,7 +6,7 @@
     <title>作品 | satoj Photography</title>
     <meta name="description" content="スポーツ写真家 satoj の作品集。水泳、ラグビー、ボート、トライアスロン、ホッケー、スピードスケート、バスケットボールなど。">
     <link rel="canonical" href="https://satojwork.com/portfolio.html">
-    <meta name="theme-color" content="#F3F5F6">
+    <meta name="theme-color" content="#FFFFFF">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
     <meta property="og:type" content="website">
@@ -19,43 +19,38 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
-    <link rel="stylesheet" href="css/style.css?v=2">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&display=swap">
+    <link rel="stylesheet" href="css/style.css?v=3">
 </head>
 <body data-title-key="doc_title_portfolio">
 
     <header class="site-header">
-        <div class="container">
-            <a href="index.html" class="logo">satoj <span>Photography</span></a>
-            <nav class="nav" aria-label="Main">
-                <a href="index.html" data-i18n="nav_home">ホーム</a>
-                <a href="portfolio.html" aria-current="page" data-i18n="nav_portfolio">作品</a>
-                <a href="index.html#profile" class="nav-sub" data-i18n="nav_profile">プロフィール</a>
-                <a href="#contact" class="nav-sub" data-i18n="nav_contact">撮影のご依頼</a>
-                <button id="languageToggle" class="lang-toggle" type="button" data-i18n="switch_lang" data-i18n-attr="aria-label:switch_lang_label">EN</button>
-            </nav>
-        </div>
+        <a href="index.html" class="logo"><span class="seal" aria-hidden="true">sato<br>j</span><span class="logo-text">satoj</span></a>
+        <nav class="nav" aria-label="Main">
+            <a href="portfolio.html" aria-current="page" data-i18n="nav_portfolio">作品</a>
+            <a href="index.html#profile" data-i18n="nav_profile">プロフィール</a>
+            <a href="#contact" data-i18n="nav_contact">撮影のご依頼</a>
+            <button id="languageToggle" class="lang-toggle" type="button" data-i18n="switch_lang" data-i18n-attr="aria-label:switch_lang_label">EN</button>
+        </nav>
     </header>
 
-    <main class="container">
+    <main class="portfolio-main">
         <section class="page-head">
-            <h1 class="display" data-i18n="portfolio_heading">作品</h1>
+            <h1 class="page-title" data-i18n="portfolio_heading">作品</h1>
         </section>
 
         <ul class="filters" id="filters" data-i18n-attr="aria-label:filter_label" aria-label="競技で絞り込む"></ul>
 
         <ul class="gallery" id="gallery" aria-live="polite"></ul>
 
-        <noscript><p class="lead">写真の表示には JavaScript を有効にしてください。 / Please enable JavaScript to view the photographs.</p></noscript>
+        <noscript><p class="noscript">写真の表示には JavaScript を有効にしてください。 / Please enable JavaScript to view the photographs.</p></noscript>
     </main>
 
     <footer class="site-footer" id="contact">
-        <div class="container">
-            <h2 class="heading" data-i18n="contact_title">撮影のご依頼</h2>
-            <p class="lead" data-i18n="contact_text">撮影のご依頼・作品の使用に関するご相談は、メールにてお気軽にご連絡ください。</p>
-            <p style="margin-top: 28px;"><a class="contact-mail" href="mailto:lilytorose1055@gmail.com">lilytorose1055@gmail.com</a></p>
-            <p class="copyright">&copy; satoj Photography. All rights reserved.</p>
-        </div>
+        <h2 data-i18n="contact_title">撮影のご依頼</h2>
+        <p data-i18n="contact_text">大会・試合の撮影、チームや選手の広報写真、作品の使用に関するご相談は、メールにてお気軽にご連絡ください。</p>
+        <a class="contact-mail" href="mailto:lilytorose1055@gmail.com">lilytorose1055@gmail.com</a>
+        <p class="copyright">&copy; satoj Photography. All rights reserved.</p>
     </footer>
 
     <!-- Lightbox -->
@@ -78,7 +73,7 @@
         <p class="lb-caption"></p>
     </div>
 
-    <script src="js/i18n.js?v=2"></script>
+    <script src="js/i18n.js?v=4"></script>
     <script src="js/photos.js?v=2"></script>
     <script src="js/gallery.js?v=2"></script>
 </body>
